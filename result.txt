@@ -1,0 +1,5 @@
+Valid Statement
+
+Intermediate Code:
+t1 = a + b
+x = t1
